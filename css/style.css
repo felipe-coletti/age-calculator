@@ -77,9 +77,12 @@
 }
 
 #result-area {
-	display: flex;
 	flex-direction: column;
 	gap: 1rem;
+}
+
+#result-area:not([hidden]) {
+	display: flex;
 }
 
 #secondary-title {
